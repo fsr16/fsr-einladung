@@ -11,7 +11,7 @@
   tops: (),
   introductory_text: none,
   online-link: "https://discord.com",
-  online-text: "online auf Discord"
+  online-text: "online on Discord"
 ) = {
   set document(title: "Invitation to the student council meeting") // TODO: Check translation
   set page(paper: "a4", margin: 2.5cm)
